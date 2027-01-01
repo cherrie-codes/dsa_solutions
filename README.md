@@ -1,2 +1,2 @@
 # DSA solutions
-My own lil diary of dsa solutions, solely for myself.
+My own little diary of dsa solutions
